@@ -1,7 +1,7 @@
 # cablebuilder – Dokumentation
 
-Tool zur Kabelkalkulation. Funktionen und Einrichtung stehen in `README.md`. Läuft auf `docker03` als Komodo-Stack
-`cablebuilder`; die SQLite-Datenbank liegt in `data/`.
+Tool zur Kabelkalkulation. Funktionen und Einrichtung stehen in `README.md`. Die SQLite-Datenbank liegt in
+`data/`.
 
 ## Nach einer Änderung
 
